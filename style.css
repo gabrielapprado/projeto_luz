@@ -1,0 +1,29 @@
+#botao{
+    display: flex;
+    justify-content: center;
+    gap:40px;
+    padding: 30px;
+    margin:40px 40px 40px 40px;
+
+}
+button{
+    width: 150px;
+    height: 40px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: rgba(109,109,110,0.7);
+
+}
+button:hover{
+    background-color:rgba(77, 77, 78, 0.7);
+}
+
+#luzes{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+}
+img{
+    max-width: 200px;
+}
