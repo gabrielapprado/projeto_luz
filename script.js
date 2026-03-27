@@ -20,16 +20,17 @@ function aparecer(){
 }
 
 function piscar(){
-    if(lampada.getAttribute("src")=="img/luzDesligada.gif")
+    if(lampada.getAttribute("src")=="img/luzDesligada.gif"){
         ligar();
-    else if(lampada.getAttribute("src")=="img/luzLigada.gif")
+    }else if(lampada.getAttribute("src")=="img/luzLigada.gif"){
         apagar();
+    }
 }
 
 function piscarAutomatico(){
-    intervalopiscar=setInterval(piscar,500)
+   intervalopiscar = setInterval(piscar, 500)
 }
 
 function pararPiscar(){
-    clearInterval(intervalopiscar)
+    clearInterval(intervalopiscar);
 }

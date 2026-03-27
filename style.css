@@ -26,4 +26,5 @@ button:hover{
 }
 img{
     max-width: 200px;
+    transition: 0.3s;
 }
