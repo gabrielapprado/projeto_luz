@@ -34,3 +34,10 @@ function piscarAutomatico(){
 function pararPiscar(){
     clearInterval(intervalopiscar);
 }
+function ligarPorTempo(){ //função para ligar a lampada por um determinado intervalo e depois apagar automaticamente
+        ligar();
+
+    setTimeout(function() {
+        apagar();
+        }, 5000);
+}
